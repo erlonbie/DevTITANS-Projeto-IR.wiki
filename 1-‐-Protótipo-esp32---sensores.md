@@ -40,7 +40,7 @@ A implementação do emissor e receptor infravermelho foi concluída com sucesso
 Os comandos em hexadecimal foram enviados com sucesso pelo monitor serial, resultando no acionamento adequado dos LEDs. O comportamento esperado foi observado, com o semáforo alternando entre os estados (vermelho, amarelo, verde) conforme o código implementado.
 
 ### 6. Considerações Finais
-O protótipo do semáforo controlado por ESP32 com sensores infravermelhos foi bem-sucedido. A comunicação entre os sensores e o ESP32 funcionou corretamente, e o acionamento do semáforo via comandos hexadecimal foi validado. O próximo passo será ajustar o hardware e o software para melhorar a precisão e confiabilidade das leituras dos sensores, além de considerar a implementação em uma placa de circuito impresso (PCB) para maior robustez.
+O protótipo do semáforo controlado por ESP32 com sensores infravermelhos foi bem-sucedido. A comunicação entre os sensores e o ESP32 funcionou corretamente, e o acionamento do semáforo via comandos hexadecimal foi validado. O próximo passo será ajustar o hardware e o software para melhorar a precisão e confiabilidade das leituras dos sensores.
 
 ### 7. Autores
 - Evandro Salvador 
