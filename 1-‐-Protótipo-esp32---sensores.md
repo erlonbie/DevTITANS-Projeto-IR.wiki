@@ -23,6 +23,11 @@ O circuito foi projetado para conectar os sensores ao ESP32. Utilizou-se uma pro
 
 FOTO DO ESQUEMATICO DO CIRCUITO
 
+![image](https://github.com/user-attachments/assets/aee3b7b3-3603-4f76-995f-2abc3ea3d7d8)
+
+![image](https://github.com/user-attachments/assets/f0915a4b-9832-471d-b5be-73a3c7ca2664)
+
+
 ### 4.3. Montagem do Circuito
 A montagem foi realizada em uma protoboard, com o ESP32 conectado aos sensores e ao semáforo LED. Jumpers foram utilizados para interligar os componentes.
 
