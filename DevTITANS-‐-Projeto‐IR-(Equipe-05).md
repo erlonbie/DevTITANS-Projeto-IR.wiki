@@ -8,7 +8,7 @@ Protótipo esp32 + sensores Driver do protótipo Instalação do driver no AOSP 
 - [2 ‐ Driver do protótipo](https://github.com/erlonbie/DevTITANS-Projeto-IR/wiki/2-%E2%80%90-Driver-do-prot%C3%B3tipo)
 - [3 ‐ Instalação do driver no AOSP (Emulador)](https://github.com/erlonbie/DevTITANS-Projeto-IR/wiki/3-%E2%80%90-Instala%C3%A7%C3%A3o-do-driver-no-AOSP-(Emulador))
 - [4 ‐ Biblioteca do dispositivo](https://github.com/erlonbie/DevTITANS-Projeto-IR/wiki/4-%E2%80%90-Biblioteca-do-dispositivo)
-- [5 ‐ Implementar a HAL customizada para o sensor IR](https://github.com/erlonbie/DevTITANS-Projeto-IR/wiki/5-%E2%80%90-Implementar-a-HAL-customizada-para-o-sensor-IR
+- [5 ‐ Implementar a HAL customizada para o sensor IR](https://github.com/erlonbie/DevTITANS-Projeto-IR/wiki/5-%E2%80%90-Implementar-a-HAL-customizada-para-o-sensor-IR)
 - [6 ‐ Cliente da HAL)](https://github.com/erlonbie/DevTITANS-Projeto-IR/wiki/6-%E2%80%90-Cliente-da-HAL)
 - [7 ‐ Manager e Aplicativo Inicial](https://github.com/erlonbie/DevTITANS-Projeto-IR/wiki/7-%E2%80%90-Manager-e-Aplicativo-Inicial)
 - [8 ‐ Aplicativo Final (Emulador)
