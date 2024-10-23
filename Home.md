@@ -5,6 +5,9 @@ Página inicial com links para outras páginas:
 - [3 ‐ Instalação do driver no AOSP (Emulador)](https://github.com/erlonbie/DevTITANS-Projeto-IR/wiki/3-%E2%80%90-Instala%C3%A7%C3%A3o-do-driver-no-AOSP-(Emulador))
 - [3 ‐ Instalação do driver no AOSP (Emulador)](https://github.com/erlonbie/DevTITANS-Projeto-IR/wiki/3-%E2%80%90-Instala%C3%A7%C3%A3o-do-driver-no-AOSP-(Emulador))
 - [3 ‐ Instalação do driver no AOSP (Emulador)](https://github.com/erlonbie/DevTITANS-Projeto-IR/wiki/3-%E2%80%90-Instala%C3%A7%C3%A3o-do-driver-no-AOSP-(Emulador))
+- [3 ‐ Instalação do driver no AOSP (Emulador)](https://github.com/erlonbie/DevTITANS-Projeto-IR/wiki/3-%E2%80%90-Instala%C3%A7%C3%A3o-do-driver-no-AOSP-(Emulador))
+- [3 ‐ Instalação do driver no AOSP (Emulador)](https://github.com/erlonbie/DevTITANS-Projeto-IR/wiki/3-%E2%80%90-Instala%C3%A7%C3%A3o-do-driver-no-AOSP-(Emulador))
+- [3 ‐ Instalação do driver no AOSP (Emulador)](https://github.com/erlonbie/DevTITANS-Projeto-IR/wiki/3-%E2%80%90-Instala%C3%A7%C3%A3o-do-driver-no-AOSP-(Emulador))
 
 
 Autores:
