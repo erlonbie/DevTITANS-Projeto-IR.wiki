@@ -15,6 +15,7 @@ Desenvolver um sistema de controle de semáforo LED utilizando ESP32. Integrar s
 - Serial Monitor (para envio de comandos)
 
 ### 4. Etapas do Desenvolvimento
+
 #### 4.1. Escolha dos Sensores
 Os sensores escolhidos foram infravermelhos para permitir a detecção de obstáculos ou sinais à distância. Estes sensores são capazes de emitir e receber sinais, acionando o semáforo com base nos comandos recebidos.
 
@@ -37,7 +38,8 @@ O ESP32 foi programado utilizando a IDE Arduino para controlar os LEDs do semáf
 #### 4.5. Testes de Comunicação
 Testes foram realizados para verificar a comunicação entre o ESP32 e os sensores. O monitor serial foi utilizado para enviar comandos em hexadecimal, acionando o semáforo de acordo com as leituras do sensor.
 
-##3 5. Resultados Obtidos
+### 3 5. Resultados Obtidos
+
 #### 5.1. Protótipo do Emissor/Receptor
 A implementação do emissor e receptor infravermelho foi concluída com sucesso. O sistema foi capaz de detectar sinais e enviar comandos para acionar o semáforo LED, alterando as cores conforme programado.
 
