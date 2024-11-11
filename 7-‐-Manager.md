@@ -2,7 +2,7 @@
 
 ### 1. Introdução
 
-Este relatório descreve o desenvolvimento de um gerenciador de dispositivos para controlar e configurar o sensor infravermelho (IR) em uma plataforma Android. O projeto foi baseado nos conceitos abordados nos Labs 5 a 9 e tem como objetivo desenvolver uma aplicação que permite a integração de um serviço HAL (Hardware Abstraction Layer) com uma biblioteca AIDL (Android Interface Definition Language), visando proporcionar o controle completo sobre o sensor IR, incluindo funcionalidades de transmissão e recepção de sinais. Para validar o funcionamento, também foi criado um aplicativo inicial para realizar testes com o sensor.
+Este relatório descreve o desenvolvimento de um gerenciador de dispositivos para controlar e configurar o sensor infravermelho (IR) em uma plataforma Android. O projeto tem como objetivo desenvolver uma aplicação que permite a integração de um serviço HAL (Hardware Abstraction Layer) com uma biblioteca AIDL (Android Interface Definition Language), visando proporcionar o controle completo sobre o sensor IR, incluindo funcionalidades de transmissão e recepção de sinais. Para validar o funcionamento, também foi criado um aplicativo inicial para realizar testes com o sensor.
 
 ### 2. Estrutura do Projeto
 
@@ -29,7 +29,7 @@ Além disso, o `Android.bp` especifica que o arquivo de permissão `devtitans.sm
 
 O desenvolvimento do `SmartIRManager` foi concluído com sucesso, integrando a biblioteca AIDL e o serviço HAL para controle do sensor IR em Android. Essa implementação permite o uso completo do sensor, incluindo funcionalidades avançadas como transmissão e recepção de dados. A arquitetura do sistema foi planejada para ser modular e escalável, facilitando futuras expansões ou adaptações.
 
-Os testes iniciais realizados com o aplicativo confirmam o funcionamento esperado do gerenciador, demonstrando que o `SmartIRManager` é capaz de comunicar-se efetivamente com o serviço SmartIR. Esse projeto estabelece uma base sólida para futuros desenvolvimentos que envolvam a manipulação de sensores em Android, destacando-se pela clareza na organização do código e pela facilidade de uso proporcionada ao desenvolvedor.
+Os testes iniciais realizados com o aplicativo confirmam o funcionamento esperado do gerenciador, demonstrando que o `SmartIRManager` é capaz de comunicar-se efetivamente com o serviço SmartIR. 
 
 ### 5. Autores
 - Erlon Bié
