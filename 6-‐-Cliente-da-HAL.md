@@ -24,4 +24,6 @@ um cliente HAL pode ser um aplicativo ou serviço que se comunica com o HAL por 
 
 O projeto cumpre seu objetivo de abstrair as funcionalidades do dispositivo, facilitando sua integração e uso em aplicações Android.
 
-**5. Autores**
+### 7. Autores**
+- Erlon Bié
+- Evandro Salvador (WIKI)
